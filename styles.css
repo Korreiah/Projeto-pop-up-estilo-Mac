@@ -1,0 +1,146 @@
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Unbounded:wght@200..900&display=swap');
+
+* { 
+    font-family: "Unbounded", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+    
+    
+
+}
+
+body {
+
+     background: #05050a;
+}
+
+/* Janela do terminal */
+.terminal-container {
+  background-color: #0d0d16;
+  border: 1px solid #1a1a2e;
+  border-radius: 8px;
+  max-width: 800px;
+  margin: 0 auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+  overflow: hidden;
+}
+/* Barra superior do terminal */
+.terminal-header {
+  background-color: #08080e;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center; 
+  border-bottom: 1px solid #1a1a2e;
+}
+
+/* Três botões coloridos */
+
+.terminal-buttons {
+        display: flex;
+        gap: 8px;  
+}
+.circle {
+     width: 12px;
+     height: 12px;
+     border-radius: 50%;
+}
+
+.red {background-color: #ff5f56;}
+.yellow {background-color: #ffbd2e;} 
+.green {background-color: #27c93f;}
+/* Texto informativo da barra */
+
+.terminal-title {
+        color: #626279;
+        font-size: 13px;
+        text-shadow: 0 0 10px rgba(105, 106, 106, 0.6), 
+               0 0 20px rgba(252, 252, 252, 0.3);
+        margin-right: 330px;
+
+}
+
+.code-table {
+
+ width: 100%;
+ border-collapse: collapse;   
+}
+
+.code-table td {
+    padding: 10px;
+    vertical-align: top;
+    line-height: 1.6;
+    font-size: 50px;
+}
+
+.developer{
+     margin-left: 150px;
+      text-shadow: 0 0 10px rgba(42, 41, 41, 0.6), 
+               0 0 20px rgba(118, 63, 63, 0.3);
+
+    }
+
+.drykous{
+
+ margin-left: 350px;
+ text-shadow: 0 0 10px rgba(42, 41, 41, 0.6), 
+               0 0 20px rgba(118, 63, 63, 0.3);
+}
+
+
+.traco {
+     color: #3a3a3b;
+}
+
+.barra-final {
+  background-color: #0d0d16;
+  border: 1px solid #1a1a2e;
+  border-radius: 8px;
+  max-width: 800px;
+  margin: 0 auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+  overflow: hidden;
+}
+
+.barra-tit {
+  background-color: #08080e;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center; 
+  border-bottom: 1px solid #1a1a2e;
+}
+
+.barra-tit1 {
+        display: flex;
+        gap: 360px;  
+}
+
+.circle1 {
+      width: 12px;
+     height: 12px;
+     border-radius: 50%;
+     
+}
+
+.gray { background-color: #7d7c7c3b; }
+.white { background-color: #7d7c7c3b; }
+.blue { background-color: #7d7c7c3b; }
+
+.color-red {
+    color: #a41810a5;
+}
+
+.html {
+    font-family: "Geist-Mono", sans-serif;
+    color: #27c93f;
+    font-size: 22px;
+    margin-left: 260px;
+    font-weight: 200;
+
+}
